@@ -1,14 +1,14 @@
 :warning: [Clique aqui para a versão em português](https://github.com/PedroKrauzer/curriculo) :warning:
 
 # Pedro Henrique Dorneles Krauzer da Rosa
-1. [Contact Information](https://github.com/KrauzerPH94/curriculo/blob/main/README.md#informa%C3%A7%C3%B5es-de-contato)
-1. [Carrer Goal](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#objetivo)
-1. [Personal Profile](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#perfil-pessoal)
-1. [Academic Formation](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#forma%C3%A7%C3%A3o)
-1. [Language Knowledge](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#idiomas)
-1. [Tech Knowledge](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#inform%C3%A1tica)
-1. [Professional Experience](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#heavy_dollar_sign-experi%C3%AAncias-profissionais)
-1. [Extra Activities](https://github.com/KrauzerPH94/curriculo?fbclid=IwAR2nf9ek4ATU02XdFDgBm9FUmdDXIGAjJOLLoE1x08D6SQkiw5Eq5FVNemQ#atividades-complementares)
+1. [Contact Information](https://github.com/PedroKrauzer/curriculo/wiki/Resume#contact-information)
+1. [Carrer Goal](https://github.com/PedroKrauzer/curriculo/wiki/Resume#goals)
+1. [Personal Profile](https://github.com/PedroKrauzer/curriculo/wiki/Resume#personal-profile)
+1. [Academic Formation](https://github.com/PedroKrauzer/curriculo/wiki/Resume#formation)
+1. [Language Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#languages)
+1. [Tech Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#tech-knowledge)
+1. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-professional-experience)
+1. [Extra Activities](https://github.com/PedroKrauzer/curriculo/wiki/Resume#extra-activities)
 ---
 
 ## Contact Information
