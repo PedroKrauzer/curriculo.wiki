@@ -1,4 +1,4 @@
-:warning: [Clique aqui para a versão em português](https://github.com/KrauzerPH94/curriculo/blob/main/README.md) :warning:
+:warning: [Clique aqui para a versão em português](https://github.com/PedroKrauzer/curriculo) :warning:
 
 # Pedro Henrique Dorneles Krauzer da Rosa
 1. [Contact Information](https://github.com/KrauzerPH94/curriculo/blob/main/README.md#informa%C3%A7%C3%B5es-de-contato)
