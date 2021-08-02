@@ -62,7 +62,7 @@ Information Technology, development and infrastructure.
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
 - Acess via Telnet, SSH and FTP on various platforms;
-- iPBX digital telephone exchange management;
+- iPBX digital telephone exchange management.
 
 ### :office: July/ 2020 – April/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
 :briefcase: ``Function: IT Support Intern and Customer Support, N1 Team.``
@@ -70,7 +70,7 @@ Information Technology, development and infrastructure.
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
 - Technical data and evidence gathering in protocols on first level;
-- iPBX digital telephone exchange management;
+- iPBX digital telephone exchange management.
 
 ### :office: December/ 2018 – June/ 2020 – [Canoas Tec](http://canoastec.rs.gov.br/site/)
 :briefcase: ``Function: IT Support Intern, N1 Team Remotely.``
@@ -86,7 +86,7 @@ Information Technology, development and infrastructure.
 - Maintenence of office materials in general;
 - cleaning materials and also consumable materials;
 - Quotation with several suppliers;
-- External activities in general;
+- External activities in general.
 
 ### :office: August/ 2013 – June/ 2014 – Exército Brasileiro
 :briefcase: ``Function: Brazilian Army Soldier.``
