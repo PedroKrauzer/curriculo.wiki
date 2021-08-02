@@ -61,7 +61,6 @@ Information Technology, development and infrastructure.
 #### :pushpin: Acitivies:
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
-- Technical data and evidence gathering in protocols on first level;
 - Acess via Telnet, SSH and FTP on various platforms;
 - iPBX digital telephone exchange management;
 
@@ -71,14 +70,12 @@ Information Technology, development and infrastructure.
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
 - Technical data and evidence gathering in protocols on first level;
-- Huawei and Parks ONU management;
 - iPBX digital telephone exchange management;
 
 ### :office: December/ 2018 – June/ 2020 – [Canoas Tec](http://canoastec.rs.gov.br/site/)
 :briefcase: ``Function: IT Support Intern, N1 Team Remotely.``
 #### :pushpin: Activities:
 - Remote access softwares like Team Viewer and Ultra VNC;
-- Grant of access on system folders;
 - User maintanence using Active Directory;
 - Problem solving using GLPI system from the developer called ABACO;
 - Responsible on the training of new members of the N1 Support Team.
@@ -90,13 +87,11 @@ Information Technology, development and infrastructure.
 - cleaning materials and also consumable materials;
 - Quotation with several suppliers;
 - External activities in general;
-- Distribution of the supplies.
 
 ### :office: August/ 2013 – June/ 2014 – Exército Brasileiro
 :briefcase: ``Function: Brazilian Army Soldier.``
 #### :pushpin: Activities:
 - Sentinel protocols and security procedures thought the facilities;
-- Warehouse experience;
 - Fire prevention instructions and first aid instructions;
 - Physical training routines, teamwork;
 - Storage organization and maintenence.
@@ -104,7 +99,6 @@ Information Technology, development and infrastructure.
 ### :office: September/2010 – September/ 2011 – [Conselho Regional de Farmácias do RS](https://www.crfrs.org.br/)
 :briefcase: ``Function: Intern, Office Boy.``
 #### :pushpin: Activities:
-- Bank slip payment;
 - Document transportation;
 - Digitalization of financial documents;
 - Organization of payment receipts;
