@@ -56,7 +56,15 @@ Information Technology, development and infrastructure.
 | Low-level Coding                | :heavy_check_mark:  |                     |
 
 ## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
-### :office: April/ 2021 – Actual Job – [One Telecom](https://www.onetelecom.net.br/)
+### :office: September/ 2021 – Actual Job – [Dataweb](https://dataweb.com.br/)
+:briefcase: ``Function: IT Remote Support for Technological Systems``
+#### :pushpin: Activities:
+- Support to company management software such as ERPs;
+- Instalation, maintenance and updating of systems and servers;
+- Maintenance of databases keys from local and cloud servers;
+- Remote access, phone calls, e-mails and tickets.
+
+### :office: April/ 2021 – September/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
 :briefcase: ``Função: IT, Internet and Telecoms Support , N1 Pleno.``
 #### :pushpin: Acitivies:
 - Customer support using e-mail, phone calls and also a chatbot;
