@@ -56,13 +56,18 @@ Information Technology, development and infrastructure.
 | Low-level Coding                | :heavy_check_mark:  |                     |
 
 ## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
-### :office: September/ 2021 – Actual Job – [Dataweb](https://dataweb.com.br/)
+### :office: September/ 2022 – Actual Job – [Leef Tecnologia em Negócios](https://leef.com.br/)
 :briefcase: ``Function: IT Remote Support for Technological Systems``
 #### :pushpin: Activities:
-- Support to company management software such as ERPs;
-- Instalation, maintenance and updating of systems and servers;
-- Maintenance of databases keys from local and cloud servers;
-- Remote access, phone calls, e-mails and tickets.
+- In progress, still in training
+
+### :office: September/ 2021 – September/ 2022 – [Dataweb](https://dataweb.com.br/)
+:briefcase: ``Function: IT Remote Support for Technological Systems``
+#### :pushpin: Activities:
+- Instalation, maintenance and updating of the ERP on stations and servers;
+- Manipulation of SGBD keys and scripts on local and remote stations;
+- Remote access, tickets system, e-mails, phone calls and also helpdesk;
+- Software testing, changelog updates and detailed documentation.
 
 ### :office: April/ 2021 – September/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
 :briefcase: ``Função: IT, Internet and Telecoms Support , N1 Pleno.``
