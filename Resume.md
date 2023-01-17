@@ -22,7 +22,7 @@
 :globe_with_meridians: [LinkedIn](https://www.linkedin.com/in/pedro-krauzer-51103a101/) :globe_with_meridians: [Facebook](https://www.facebook.com/pedro.krauzer) :globe_with_meridians: [Instagram](https://www.instagram.com/kraauzer/?hl=pt-br)
 
 ## GOALS
-Information Technology, development and infrastructure.
+Technological system analysis and fullstack development.
 
 ## PERSONAL PROFILE
 - Proactivity, responsability, IT enthusiast;
