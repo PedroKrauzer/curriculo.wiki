@@ -56,7 +56,7 @@ Information Technology, development and infrastructure.
 | Active Directory                |          |          | :heavy_check_mark:  |
 | Low-level Coding                | :heavy_check_mark:  |                     |
 
-## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
+## :heavy_dollar_sign: ACTUAL POSITION
 ### :office: January/ 2023 – [Sindus ANDRITZ](https://www.andritz.com/pulp-and-paper-en/locations/sindus-ltda-porto-alegre-brazil/sindus-ltda-porto-alegre-brazil)
 :briefcase: ``Position: Application Assistant``
 #### :pushpin: Activities:
