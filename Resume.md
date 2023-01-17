@@ -7,8 +7,9 @@
 1. [Academic Formation](https://github.com/PedroKrauzer/curriculo/wiki/Resume#formation)
 1. [Language Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#languages)
 1. [Tech Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#tech-knowledge)
-1. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-professional-experience)
-1. [Extra Activities](https://github.com/PedroKrauzer/curriculo/wiki/Resume#extra-activities)
+2. [Actual Position]()
+3. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-professional-experience)
+4. [Extra Activities](https://github.com/PedroKrauzer/curriculo/wiki/Resume#extra-activities)
 ---
 
 ## Contact Information
@@ -56,13 +57,23 @@ Information Technology, development and infrastructure.
 | Low-level Coding                | :heavy_check_mark:  |                     |
 
 ## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
-### :office: September/ 2022 – Actual Job – [Leef Tecnologia em Negócios](https://leef.com.br/)
-:briefcase: ``Function: IT Remote Support for Technological Systems``
+### :office: January/ 2023 – [Sindus ANDRITZ](https://www.andritz.com/pulp-and-paper-en/locations/sindus-ltda-porto-alegre-brazil/sindus-ltda-porto-alegre-brazil)
+:briefcase: ``Position: Application Assistant``
 #### :pushpin: Activities:
-- In progress, still in training
+- Still in training...
+
+## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
+### :office: September/ 2022 – January/ 2023 – [Leef Tecnologia em Negócios](https://leef.com.br/)
+:briefcase: ``Position: IT Remote Support for Protheus ERP System``
+#### :pushpin: Activities:
+- Protheus error analysis;
+- Procedure documentation;
+- VPN access and remote server access;
+- Access documentation;
+- Configuration file editing.
 
 ### :office: September/ 2021 – September/ 2022 – [Dataweb](https://dataweb.com.br/)
-:briefcase: ``Function: IT Remote Support for Technological Systems``
+:briefcase: ``Position: IT Remote Support for Technological Systems``
 #### :pushpin: Activities:
 - Instalation, maintenance and updating of the ERP on stations and servers;
 - Manipulation of SGBD keys and scripts on local and remote stations;
@@ -70,7 +81,7 @@ Information Technology, development and infrastructure.
 - Software testing, changelog updates and detailed documentation.
 
 ### :office: April/ 2021 – September/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
-:briefcase: ``Função: IT, Internet and Telecoms Support , N1 Pleno.``
+:briefcase: ``Position: IT, Internet and Telecoms Support , N1 Pleno.``
 #### :pushpin: Acitivies:
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
@@ -78,7 +89,7 @@ Information Technology, development and infrastructure.
 - iPBX digital telephone exchange management.
 
 ### :office: July/ 2020 – April/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
-:briefcase: ``Function: IT Support Intern and Customer Support, N1 Team.``
+:briefcase: ``Position: IT Support Intern and Customer Support, N1 Team.``
 #### :pushpin: Activities:
 - Customer support using e-mail, phone calls and also a chatbot;
 - JIRA platform for managing technical protocols;
@@ -86,7 +97,7 @@ Information Technology, development and infrastructure.
 - iPBX digital telephone exchange management.
 
 ### :office: December/ 2018 – June/ 2020 – [Canoas Tec](http://canoastec.rs.gov.br/site/)
-:briefcase: ``Function: IT Support Intern, N1 Team Remotely.``
+:briefcase: ``Position: IT Support Intern, N1 Team Remotely.``
 #### :pushpin: Activities:
 - Remote access softwares like Team Viewer and Ultra VNC;
 - User maintanence using Active Directory;
@@ -94,7 +105,7 @@ Information Technology, development and infrastructure.
 - Responsible on the training of new members of the N1 Support Team.
 
 ### :office: September/ 2014 – September/ 2015 – [Sindilojas Porto Alegre](https://sindilojaspoa.com.br/)
-:briefcase: ``Function: Administrative assistant.``
+:briefcase: ``Position: Administrative assistant.``
 #### :pushpin: Activities:
 - Maintenence of office materials in general;
 - cleaning materials and also consumable materials;
@@ -102,7 +113,7 @@ Information Technology, development and infrastructure.
 - External activities in general.
 
 ### :office: August/ 2013 – June/ 2014 – Exército Brasileiro
-:briefcase: ``Function: Brazilian Army Soldier.``
+:briefcase: ``Position: Brazilian Army Soldier.``
 #### :pushpin: Activities:
 - Sentinel protocols and security procedures thought the facilities;
 - Fire prevention instructions and first aid instructions;
@@ -110,7 +121,7 @@ Information Technology, development and infrastructure.
 - Storage organization and maintenence.
 
 ### :office: September/2010 – September/ 2011 – [Conselho Regional de Farmácias do RS](https://www.crfrs.org.br/)
-:briefcase: ``Function: Intern, Office Boy.``
+:briefcase: ``Position: Intern, Office Boy.``
 #### :pushpin: Activities:
 - Document transportation;
 - Digitalization of financial documents;
@@ -119,7 +130,7 @@ Information Technology, development and infrastructure.
 
 ## EXTRA ACTIVITIES
 #### :fleur_de_lis: ``Boy Scout Movement:`` participation in the scout movement since 2010.
-#### :musical_note: ``Music experience:`` participation in a musical group, performing shows for small audiences in 2012.
+#### :musical_note: ``Music experience:`` participation in a musical group, small audiences in 2012.
 #### :sos: ``Rescuer course:`` training course in first aid techniques provided in the experience.
 
 [Return to The Top](https://github.com/PedroKrauzer/curriculo/wiki/Resume#pedro-henrique-dorneles-krauzer-da-rosa)
