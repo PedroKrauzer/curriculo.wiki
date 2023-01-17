@@ -46,15 +46,14 @@ Information Technology, development and infrastructure.
 
 ## TECH KNOWLEDGE
 | Levels of Knowledge | Basic | Intermediate | Advanced |
-| ------------------- | ----- | ------------ | -------- |
-| WPS Office / Microsoft Office   |          |          | :heavy_check_mark:  |
-| Hardware maintenance / Software |          |          | :heavy_check_mark:  |
-| TCP/IP Network                  |          | :heavy_check_mark: |           |
-| Code Editors / Scripts          |          | :heavy_check_mark: |           |
-| Graphical Editing               |          |          | :heavy_check_mark:  |
-| Database                        | :heavy_check_mark: ||                     |
-| Active Directory                |          |          | :heavy_check_mark:  |
-| Low-level Coding                | :heavy_check_mark:  |                     |
+| ---------------------- | ------ | ------------- | -------- |
+| Office Suit ||| :heavy_check_mark: |
+| Hardware / Network || :heavy_check_mark: ||
+| Graphical Editing || :heavy_check_mark: ||
+| Git / GitHub || :heavy_check_mark: ||
+| Databases | :heavy_check_mark: |||
+| HTML / CSS || :heavy_check_mark: ||
+| JavaScript | :heavy_check_mark: ||||
 
 ## :heavy_dollar_sign: ACTUAL POSITION
 ### :office: January/ 2023 – [Sindus ANDRITZ](https://www.andritz.com/pulp-and-paper-en/locations/sindus-ltda-porto-alegre-brazil/sindus-ltda-porto-alegre-brazil)
