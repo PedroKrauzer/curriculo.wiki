@@ -35,7 +35,7 @@ Technological system analysis and fullstack development.
 
 | Course | Location | Institution | Situation |
 | ------ | -------- | ----------- | --------- |
-| :mortar_board: Systems Analysis and Development | :earth_americas: [Sapucaia/ RS](https://bit.ly/3rHedUV) | :school: [Anhanguera Educational](https://www.anhanguera.com/) | :hourglass: ongoing |
+| :mortar_board: Systems Analysis and Development | :earth_americas: [Sapucaia/ RS](https://bit.ly/3rHedUV) | :school: [Anhanguera Educational](https://www.anhanguera.com/) | :white_check_mark: completed in 2022 |
 | :mortar_board: Systems Analysis and Development | :earth_americas: [Canoas/ RS](https://bit.ly/2VmU7mI) | :school: [Instituto Federal do RS](https://ifrs.edu.br/) | :x: unfinished |
 | :mortar_board: Technical Course | :earth_americas: [Porto Alegre/ RS](https://bit.ly/3rIyh9J) | :school: [Faculdade de Tecnologia](https://www.ftec.com.br/porto-alegre/) | :white_check_mark: completed in 2015 |
 | :mortar_board: Highschool | :earth_americas: [Porto Alegre/ RS](https://bit.ly/3rIyh9J) | :school: Colégio Estadual Dom João Becker | :white_check_mark: completed in 2011 |
