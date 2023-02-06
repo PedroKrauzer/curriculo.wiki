@@ -225,7 +225,7 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Sindilojas Porto Alegre -->
-        <ul><b>1. </b>Maintenence of office materials;</ul>
+        <ul><b>1. </b>Maintenance of office materials;</ul>
         <ul><b>2. </b>Cleaning and also consumable;</ul>
         <ul><b>3. </b>Stock control of the warehouse;</ul>
         <ul><b>4. </b>Quotation with several suppliers;</ul>
@@ -253,7 +253,7 @@ Technological system analysis, web and mobile development.
         <!-- Atividades da Exército Brasileiro -->
         <ul><b>1. </b>Sentinel protocols and security;</ul>
         <ul><b>2. </b>Warehouse experience;</ul>
-        <ul><b>3. </b>Storage organization and maintenence;</ul>
+        <ul><b>3. </b>Storage organization and maintenance;</ul>
         <ul><b>4. </b>Fire prevention instructions;</ul>
         <ul><b>5. </b>Physical training routines, teamwork.</ul>
       </td>
