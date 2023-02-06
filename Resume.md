@@ -94,9 +94,9 @@ Technological system analysis, web and mobile development.
    <tr>
       <td>
         <p>
-            <b>💼 Posição:</b> Application Assistant<br>
-            <b>⏳ Período:</b> Jan/2023 – Actual Job<br><br>
-            <b>📌 Atividades:</b>
+            <b>💼 Position:</b> Application Assistant<br>
+            <b>⏳ Duration:</b> Jan/2023 – Actual Job<br><br>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Sindus ANDRITZ -->
         <ul><b>1. </b>Still in training...</ul>
@@ -121,7 +121,7 @@ Technological system analysis, web and mobile development.
         <p><br>
             <b>💼 Position:</b> Protheus ERP Support<br>
             <b>⏳ Duration:</b> Sep/2022 – Jan/2023<br><br>
-            <b>📌 Acitivies:</b>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Leef Tecnologia -->
         <ul><b>1. </b>Protheus error analysis;</ul>
@@ -205,9 +205,9 @@ Technological system analysis, web and mobile development.
    <tr>
       <td>
         <p>
-            <b>💼 Posição:</b> Intern N1 Technician Support<br>
-            <b>⏳ Período:</b> Dec/2018 – Jun/2020<br><br>
-            <b>📌 Atividades:</b>
+            <b>💼 Position:</b> Intern N1 Technician Support<br>
+            <b>⏳ Duration:</b> Dec/2018 – Jun/2020<br><br>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da CanoasTec -->
         <ul><b>1. </b>Remote support;</ul>
@@ -220,16 +220,16 @@ Technological system analysis, web and mobile development.
       </td>
       <td>
         <p>
-            <b>💼 Posição:</b> Administrative Assistant<br>
-            <b>⏳ Período:</b> Sep/2014 – Sep/2015<br><br>
-            <b>📌 Atividades:</b>
+            <b>💼 Position:</b> Administrative Assistant<br>
+            <b>⏳ Duration:</b> Sep/2014 – Sep/2015<br><br>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Sindilojas Porto Alegre -->
         <ul><b>1. </b>Maintenence of office materials;</ul>
         <ul><b>2. </b>Cleaning and also consumable;</ul>
         <ul><b>3. </b>Stock control of the warehouse;</ul>
         <ul><b>4. </b>Quotation with several suppliers;</ul>
-        <ul><b>5. </b>ATIExternal activities in generalVIDADE;</ul>
+        <ul><b>5. </b>External activities in general;</ul>
         <ul><b>6. </b>Distribution of the supplies.</ul>
       </td>
    </tr>
@@ -246,9 +246,9 @@ Technological system analysis, web and mobile development.
    <tr>
       <td>
         <p>
-            <b>💼 Posição:</b> Brazilian Army Soldier<br>
-            <b>⏳ Período:</b> Ago/2013 – Jun/2014<br><br>
-            <b>📌 Atividades:</b>
+            <b>💼 Position:</b> Brazilian Army Soldier<br>
+            <b>⏳ Duration:</b> Ago/2013 – Jun/2014<br><br>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Exército Brasileiro -->
         <ul><b>1. </b>Sentinel protocols and security</ul>
@@ -259,9 +259,9 @@ Technological system analysis, web and mobile development.
       </td>
       <td>
         <p>
-            <b>💼 Posição:</b> Office Boy Intern<br>
-            <b>⏳ Período:</b> Sep/2010 – Sep/2011<br><br>
-            <b>📌 Atividades:</b>
+            <b>💼 Position:</b> Office Boy Intern<br>
+            <b>⏳ Duration:</b> Sep/2010 – Sep/2011<br><br>
+            <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Conselho Regional de Farmácias do RS -->
         <ul><b>1. </b>Document transportation</ul>
