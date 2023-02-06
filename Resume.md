@@ -24,7 +24,7 @@
 [<img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white">](https://www.facebook.com/pedro.krauzer)
 
 ## GOALS
-Technological system analysis and fullstack development.
+Technological system analysis, web and mobile development.
 
 ## PERSONAL PROFILE
 - Proactivity, responsability, IT enthusiast;
