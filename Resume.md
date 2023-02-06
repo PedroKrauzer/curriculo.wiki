@@ -19,7 +19,9 @@
 
 :house: [Canoas / RS - Bairro Centro](https://bit.ly/2VmU7mI)
 
-:globe_with_meridians: [LinkedIn](https://www.linkedin.com/in/pedro-krauzer-51103a101/) :globe_with_meridians: [Facebook](https://www.facebook.com/pedro.krauzer) :globe_with_meridians: [Instagram](https://www.instagram.com/kraauzer/?hl=pt-br)
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/pedro-krauzer-51103a101/)
+[<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">](https://www.instagram.com/kraauzer/?hl=pt-br)
+[<img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white">](https://www.facebook.com/pedro.krauzer)
 
 ## GOALS
 Technological system analysis and fullstack development.
@@ -45,91 +47,229 @@ Technological system analysis and fullstack development.
 | Portuguese | Native | Native | Native |
 
 ## TECH KNOWLEDGE
-| Levels of Knowledge | Basic | Intermediate | Advanced |
-| ---------------------- | ------ | ------------- | -------- |
-| Office Suit ||| :heavy_check_mark: |
-| Hardware / Network || :heavy_check_mark: ||
-| Graphical Editing || :heavy_check_mark: ||
-| Git / GitHub || :heavy_check_mark: ||
-| Databases | :heavy_check_mark: |||
-| HTML / CSS || :heavy_check_mark: ||
-| JavaScript | :heavy_check_mark: ||||
+
+<table border="0">
+   <tr>
+      <td><b style="font-size:20px">Basic</b></td>
+      <td><b style="font-size:20px">Intermediate</b></td>
+      <td><b style="font-size:20px">Advanced</b></td>
+   </tr>
+   <tr>
+      <td> <!-- Basic -->
+         <ul>* JavaScript;</ul>
+         <ul>* OOP programing;</ul>
+         <ul>* Structured coding;</ul>
+         <ul>* Back-end;</ul>
+         <ul>* Front-end;</ul>
+         <ul>* Mobile.</ul>
+      </td>
+      <td> <!-- Intermediate -->
+         <ul>* TCP/IP networking;</ul>
+         <ul>* Graphical editing;</ul>
+         <ul>* GIMP;</ul>
+         <ul>* Git / GitHub;</ul>
+         <ul>* SQL databases;</ul>
+         <ul>* HTML / CSS.</ul>
+      </td>
+      <td> <!-- Advanced -->
+         <ul>* Office suite;</ul>
+         <ul>* Hardware;</ul>
+         <ul>* Coding IDEs;</ul>
+         <ul>* Network access points;</ul>
+         <ul>* Remote access;</ul>
+         <ul>* Documentation.</ul>
+      </td>
+   </tr>
+</table>
 
 ## :heavy_dollar_sign: ACTUAL POSITION
-### :office: January/ 2023 – [Sindus ANDRITZ](https://www.andritz.com/pulp-and-paper-en/locations/sindus-ltda-porto-alegre-brazil/sindus-ltda-porto-alegre-brazil)
-:briefcase: ``Position: Application Assistant``
-#### :pushpin: Activities:
-- Still in training...
+
+<table border="0">
+  <!-- Empresa(s): Sindus ANDRITZ -->
+   <tr>
+      <td><b style="font-size:20px">
+        <a href="https://www.andritz.com/pulp-and-paper-en/locations/sindus-ltda-porto-alegre-brazil/sindus-ltda-porto-alegre-brazil">🏢 Sindus ANDRITZ</a>
+      </b></td>
+   </tr>
+   <tr>
+      <td>
+        <p>
+            <b>💼 Posição:</b> Application Assistant<br>
+            <b>⏳ Período:</b> Jan/2023 – Actual Job<br><br>
+            <b>📌 Atividades:</b>
+        </p>
+        <!-- Atividades da Sindus ANDRITZ -->
+        <ul><b>1. </b>Still in training...</ul>
+      </td>
+   </tr>
+</table>
 
 ## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
-### :office: September/ 2022 – January/ 2023 – [Leef Tecnologia em Negócios](https://leef.com.br/)
-:briefcase: ``Position: IT Remote Support for Protheus ERP System``
-#### :pushpin: Activities:
-- Protheus error analysis;
-- Procedure documentation;
-- VPN access and remote server access;
-- Access documentation;
-- Configuration file editing.
 
-### :office: September/ 2021 – September/ 2022 – [Dataweb](https://dataweb.com.br/)
-:briefcase: ``Position: IT Remote Support for Technological Systems``
-#### :pushpin: Activities:
-- Instalation, maintenance and updating of the ERP on stations and servers;
-- Manipulation of SGBD keys and scripts on local and remote stations;
-- Remote access, tickets system, e-mails, phone calls and also helpdesk;
-- Software testing, changelog updates and detailed documentation.
+<table border="0">
+  <!-- Empresa(s): Leef Tecnologia e Dataweb Tecnologia -->
+   <tr>
+      <td><b style="font-size:20px">
+        <a href="https://leef.com.br/">🏢 Leef Tecnologia</a>
+      </b></td>
+      <td><b style="font-size:20px">
+        <a href="https://dataweb.com.br/">🏢 Dataweb Tecnologia</a>
+      </b></td>
+   </tr>
+   <tr>
+      <td>
+        <p><br>
+            <b>💼 Position:</b> Protheus ERP Support<br>
+            <b>⏳ Duration:</b> Sep/2022 – Jan/2023<br><br>
+            <b>📌 Acitivies:</b>
+        </p>
+        <!-- Atividades da Leef Tecnologia -->
+        <ul><b>1. </b>Protheus error analysis;</ul>
+        <ul><b>2. </b>Procedure documentation;</ul>
+        <ul><b>3. </b>VPN access and remote server access;</ul>
+        <ul><b>4. </b>Database migration;</ul>
+        <ul><b>5. </b>Access documentation;</ul>
+        <ul><b>6. </b>Microsoft SQL Server;</ul>
+        <ul><b>7. </b>Patch application;</ul>
+        <ul><b>8. </b>Configuration file editing.</ul>
+      </td>
+      <td>
+        <p>
+            <b>💼 Position:</b> ERP Support<br>
+            <b>⏳ Duration:</b> Sep/2021 – Sep/2022<br><br>
+            <b>📌 Activities:</b>
+        </p>
+        <!-- Atividades da Dataweb Tecnologia -->
+        <ul><b>1. </b>Maintenance and updating of the ERP;</ul>
+        <ul><b>2. </b>SGBD keys and scripts on DBs;</ul>
+        <ul><b>3. </b>Remote access;</ul>
+        <ul><b>4. </b>Tickets system, e-mails, phone calls;</ul>
+        <ul><b>5. </b>Software testing;</ul>
+        <ul><b>6. </b>Changelog updates and documentation.</ul>
+      </td>
+   </tr>
 
-### :office: April/ 2021 – September/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
-:briefcase: ``Position: IT, Internet and Telecoms Support , N1 Pleno.``
-#### :pushpin: Acitivies:
-- Customer support using e-mail, phone calls and also a chatbot;
-- JIRA platform for managing technical protocols;
-- Acess via Telnet, SSH and FTP on various platforms;
-- iPBX digital telephone exchange management.
+   <!-- Empresa(s): One Telecom e One Telecom -->
+   <tr>
+      <td><b style="font-size:20px">
+        <a href="https://www.onetelecom.net.br/">🏢 One Telecom</a>
+      </b></td>
+      <td><b style="font-size:20px">
+        <a href="https://www.onetelecom.net.br/">🏢 One Telecom</a>
+      </b></td>
+   </tr>
+   <tr>
+      <td>
+        <p>
+            <b>💼 Position:</b> N1 Technician Support<br>
+            <b>⏳ Duration:</b> Apr/2020 – Sep/2021<br><br>
+            <b>📌 Activities:</b>
+        </p>
+        <!-- Atividades da One Telecom -->
+        <ul><b>1. </b>Customer support using e-mail;</ul>
+        <ul><b>2. </b>Phone calls and also a chatbot;</ul>
+        <ul><b>3. </b>JIRA platform for technical tickets;</ul>
+        <ul><b>4. </b>Technical data and evidence gathering;</ul>
+        <ul><b>5. </b>Acess via Telnet, SSH and FTP;</ul>
+        <ul><b>6. </b>ONU provisioning on Huawei OLTs;</ul>
+        <ul><b>7. </b>iPBX exchange management;</ul>
+        <ul><b>8. </b>PuTTy , WinSCP, and WinBox.</ul>
+      </td>
+      <td>
+        <p>
+            <b>💼 Position:</b> Intern N1 Technician Support<br>
+            <b>⏳ Duration:</b> Jun/2020 – Apr/2021<br><br>
+            <b>📌 Activities:</b>
+        </p>
+        <!-- Atividades da One Telecom -->
+        <ul><b>1. </b>Customer support on various channels;</ul>
+        <ul><b>2. </b>E-mail, phone calls and also a chat bot;</ul>
+        <ul><b>3. </b>JIRA platform for technical tickets;</ul>
+        <ul><b>4. </b>Technical data and evidence gathering;</ul>
+        <ul><b>5. </b>Remote acess to ONUs;</ul>
+        <ul><b>6. </b>Remote acess via Telnet using Putty;</ul>
+        <ul><b>7. </b>Huawei and Parks ONU management;</ul>
+        <ul><b>8. </b>iPBX exchange management.</ul>
+      </td>
+   </tr>
 
-### :office: July/ 2020 – April/ 2021 – [One Telecom](https://www.onetelecom.net.br/)
-:briefcase: ``Position: IT Support Intern and Customer Support, N1 Team.``
-#### :pushpin: Activities:
-- Customer support using e-mail, phone calls and also a chatbot;
-- JIRA platform for managing technical protocols;
-- Technical data and evidence gathering in protocols on first level;
-- iPBX digital telephone exchange management.
+   <!-- Empresa(s): CanoasTec e Sindilojas Porto Alegre -->
+   <tr>
+      <td><b style="font-size:20px">
+        <a href="http://canoastec.rs.gov.br/site/">🏢 CanoasTec</a>
+      </b></td>
+      <td><b style="font-size:20px">
+        <a href="https://sindilojaspoa.com.br/">🏢 Sindilojas Porto Alegre</a>
+      </b></td>
+   </tr>
+   <tr>
+      <td>
+        <p>
+            <b>💼 Posição:</b> Intern N1 Technician Support<br>
+            <b>⏳ Período:</b> Dec/2018 – Jun/2020<br><br>
+            <b>📌 Atividades:</b>
+        </p>
+        <!-- Atividades da CanoasTec -->
+        <ul><b>1. </b>Remote support;</ul>
+        <ul><b>2. </b>Team Viewer and Ultra VNC;</ul>
+        <ul><b>3. </b>Problem solving using GLPI;</ul>
+        <ul><b>4. </b>Password resets on Active Directory;</ul>
+        <ul><b>5. </b>Grant of access on system folders;</ul>
+        <ul><b>6. </b>User maintanence on Active Directory;</ul>
+        <ul><b>7. </b>Training of new members of the team.</ul>
+      </td>
+      <td>
+        <p>
+            <b>💼 Posição:</b> Administrative Assistant<br>
+            <b>⏳ Período:</b> Sep/2014 – Sep/2015<br><br>
+            <b>📌 Atividades:</b>
+        </p>
+        <!-- Atividades da Sindilojas Porto Alegre -->
+        <ul><b>1. </b>Maintenence of office materials;</ul>
+        <ul><b>2. </b>Cleaning and also consumable;</ul>
+        <ul><b>3. </b>Stock control of the warehouse;</ul>
+        <ul><b>4. </b>Quotation with several suppliers;</ul>
+        <ul><b>5. </b>ATIExternal activities in generalVIDADE;</ul>
+        <ul><b>6. </b>Distribution of the supplies.</ul>
+      </td>
+   </tr>
 
-### :office: December/ 2018 – June/ 2020 – [Canoas Tec](http://canoastec.rs.gov.br/site/)
-:briefcase: ``Position: IT Support Intern, N1 Team Remotely.``
-#### :pushpin: Activities:
-- Remote access softwares like Team Viewer and Ultra VNC;
-- User maintanence using Active Directory;
-- Problem solving using GLPI system from the developer called ABACO;
-- Responsible on the training of new members of the N1 Support Team.
-
-### :office: September/ 2014 – September/ 2015 – [Sindilojas Porto Alegre](https://sindilojaspoa.com.br/)
-:briefcase: ``Position: Administrative assistant.``
-#### :pushpin: Activities:
-- Maintenence of office materials in general;
-- cleaning materials and also consumable materials;
-- Quotation with several suppliers;
-- External activities in general.
-
-### :office: August/ 2013 – June/ 2014 – Exército Brasileiro
-:briefcase: ``Position: Brazilian Army Soldier.``
-#### :pushpin: Activities:
-- Sentinel protocols and security procedures thought the facilities;
-- Fire prevention instructions and first aid instructions;
-- Physical training routines, teamwork;
-- Storage organization and maintenence.
-
-### :office: September/2010 – September/ 2011 – [Conselho Regional de Farmácias do RS](https://www.crfrs.org.br/)
-:briefcase: ``Position: Intern, Office Boy.``
-#### :pushpin: Activities:
-- Document transportation;
-- Digitalization of financial documents;
-- Organization of payment receipts;
-- Administrative routines in general.
-
-## EXTRA ACTIVITIES
-#### :fleur_de_lis: ``Boy Scout Movement:`` participation in the scout movement since 2010.
-#### :musical_note: ``Music experience:`` participation in a musical group, performing shows for small audiences.
-#### :sos: ``Rescuer course:`` training course in first aid techniques provided in the experience.
+   <!-- Empresa(s): Exército Brasileiro e Conselho Regional de Farmácias do RS -->
+   <tr>
+      <td><b style="font-size:20px">
+        <a href="https://www.eb.mil.br/">🏢 Exército Brasileiro</a>
+      </b></td>
+      <td><b style="font-size:20px">
+        <a href="https://www.crfrs.org.br/">🏢 Conselho Regional de Farmácias do RS</a>
+      </b></td>
+   </tr>
+   <tr>
+      <td>
+        <p>
+            <b>💼 Posição:</b> Brazilian Army Soldier<br>
+            <b>⏳ Período:</b> Ago/2013 – Jun/2014<br><br>
+            <b>📌 Atividades:</b>
+        </p>
+        <!-- Atividades da Exército Brasileiro -->
+        <ul><b>1. </b>Sentinel protocols and security</ul>
+        <ul><b>2. </b>Warehouse experience</ul>
+        <ul><b>3. </b>Storage organization and maintenence</ul>
+        <ul><b>4. </b>Fire prevention instructions</ul>
+        <ul><b>5. </b>Physical training routines, teamwork</ul>
+      </td>
+      <td>
+        <p>
+            <b>💼 Posição:</b> Office Boy Intern<br>
+            <b>⏳ Período:</b> Sep/2010 – Sep/2011<br><br>
+            <b>📌 Atividades:</b>
+        </p>
+        <!-- Atividades da Conselho Regional de Farmácias do RS -->
+        <ul><b>1. </b>Document transportation</ul>
+        <ul><b>2. </b>Digitalization of financial documents</ul>
+        <ul><b>3. </b>Organization of payment receipts</ul>
+        <ul><b>4. </b>Administrative routines in general</ul>
+      </td>
+   </tr>
+</table>
 
 [Return to The Top](https://github.com/PedroKrauzer/curriculo/wiki/Resume#pedro-henrique-dorneles-krauzer-da-rosa)
