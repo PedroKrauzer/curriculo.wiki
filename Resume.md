@@ -251,11 +251,11 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Exército Brasileiro -->
-        <ul><b>1. </b>Sentinel protocols and security</ul>
-        <ul><b>2. </b>Warehouse experience</ul>
-        <ul><b>3. </b>Storage organization and maintenence</ul>
-        <ul><b>4. </b>Fire prevention instructions</ul>
-        <ul><b>5. </b>Physical training routines, teamwork</ul>
+        <ul><b>1. </b>Sentinel protocols and security;</ul>
+        <ul><b>2. </b>Warehouse experience;</ul>
+        <ul><b>3. </b>Storage organization and maintenence;</ul>
+        <ul><b>4. </b>Fire prevention instructions;</ul>
+        <ul><b>5. </b>Physical training routines, teamwork.</ul>
       </td>
       <td>
         <p>
@@ -264,10 +264,10 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Conselho Regional de Farmácias do RS -->
-        <ul><b>1. </b>Document transportation</ul>
-        <ul><b>2. </b>Digitalization of financial documents</ul>
-        <ul><b>3. </b>Organization of payment receipts</ul>
-        <ul><b>4. </b>Administrative routines in general</ul>
+        <ul><b>1. </b>Document transportation;</ul>
+        <ul><b>2. </b>Digitalization of financial documents;</ul>
+        <ul><b>3. </b>Organization of payment receipts;</ul>
+        <ul><b>4. </b>Administrative routines in general.</ul>
       </td>
    </tr>
 </table>
