@@ -56,28 +56,34 @@ Technological system analysis, web and mobile development.
    </tr>
    <tr>
       <td> <!-- Basic -->
-         <ul>* JavaScript;</ul>
-         <ul>* OOP programing;</ul>
-         <ul>* Structured coding;</ul>
-         <ul>* Back-end;</ul>
-         <ul>* Front-end;</ul>
-         <ul>* Mobile.</ul>
+        <ul>
+          <li>JavaScript;</li>
+          <li>OOP programing;</li>
+          <li>Structured coding;</li>
+          <li>Back-end;</li>
+          <li>Front-end;</li>
+          <li>Mobile.</li>
+        </ul>
       </td>
       <td> <!-- Intermediate -->
-         <ul>* TCP/IP networking;</ul>
-         <ul>* Graphical editing;</ul>
-         <ul>* GIMP;</ul>
-         <ul>* Git / GitHub;</ul>
-         <ul>* SQL databases;</ul>
-         <ul>* HTML / CSS.</ul>
+        <ul>
+          <li>TCP/IP networking;</li>
+          <li>Graphical editing;</li>
+          <li>GIMP;</li>
+          <li>Git / GitHub;</li>
+          <li>SQL databases;</li>
+          <li>HTML / CSS.</li>
+        </ul>
       </td>
       <td> <!-- Advanced -->
-         <ul>* Office suite;</ul>
-         <ul>* Hardware;</ul>
-         <ul>* Coding IDEs;</ul>
-         <ul>* Network access points;</ul>
-         <ul>* Remote access;</ul>
-         <ul>* Documentation.</ul>
+        <ul>
+          <li>Office suite;</li>
+          <li>Hardware;</li>
+          <li>Coding IDEs;</li>
+          <li>Network access points;</li>
+          <li>Remote access;</li>
+          <li>Documentation.</li>
+        </ul>
       </td>
    </tr>
 </table>
@@ -99,7 +105,9 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Sindus ANDRITZ -->
-        <ul><b>1. </b>Still in training...</ul>
+        <ol>
+          <li>Still in training...</li>
+        </ol>
       </td>
    </tr>
 </table>
@@ -124,14 +132,16 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Leef Tecnologia -->
-        <ul><b>1. </b>Protheus error analysis;</ul>
-        <ul><b>2. </b>Procedure documentation;</ul>
-        <ul><b>3. </b>VPN access and remote server access;</ul>
-        <ul><b>4. </b>Database migration;</ul>
-        <ul><b>5. </b>Access documentation;</ul>
-        <ul><b>6. </b>Microsoft SQL Server;</ul>
-        <ul><b>7. </b>Patch application;</ul>
-        <ul><b>8. </b>Configuration file editing.</ul>
+        <ol>
+          <li>Protheus error analysis;</li>
+          <li>Procedure documentation;</li>
+          <li>VPN access and remote server access;</li>
+          <li>Database migration;</li>
+          <li>Access documentation;</li>
+          <li>Microsoft SQL Server;</li>
+          <li>Patch application;</li>
+          <li>Configuration file editing.</li>
+        </ol>
       </td>
       <td>
         <p>
@@ -140,12 +150,14 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Dataweb Tecnologia -->
-        <ul><b>1. </b>Maintenance and updating of the ERP;</ul>
-        <ul><b>2. </b>SGBD keys and scripts on DBs;</ul>
-        <ul><b>3. </b>Remote access;</ul>
-        <ul><b>4. </b>Tickets system, e-mails, phone calls;</ul>
-        <ul><b>5. </b>Software testing;</ul>
-        <ul><b>6. </b>Changelog updates and documentation.</ul>
+        <ol>
+          <li>Maintenance and updating of the ERP;</li>
+          <li>SGBD keys and scripts on DBs;</li>
+          <li>Remote access;</li>
+          <li>Tickets system, e-mails, phone calls;</li>
+          <li>Software testing;</li>
+          <li>Changelog updates and documentation.</li>
+        </ol>
       </td>
    </tr>
 
@@ -166,14 +178,16 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da One Telecom -->
-        <ul><b>1. </b>Customer support using e-mail;</ul>
-        <ul><b>2. </b>Phone calls and also a chatbot;</ul>
-        <ul><b>3. </b>JIRA platform for technical tickets;</ul>
-        <ul><b>4. </b>Technical data and evidence gathering;</ul>
-        <ul><b>5. </b>Acess via Telnet, SSH and FTP;</ul>
-        <ul><b>6. </b>ONU provisioning on Huawei OLTs;</ul>
-        <ul><b>7. </b>iPBX exchange management;</ul>
-        <ul><b>8. </b>PuTTy , WinSCP, and WinBox.</ul>
+        <ol>
+          <li>Customer support using e-mail;</li>
+          <li>Phone calls and also a chatbot;</li>
+          <li>JIRA platform for technical tickets;</li>
+          <li>Technical data and evidence gathering;</li>
+          <li>Acess via Telnet, SSH and FTP;</li>
+          <li>ONU provisioning on Huawei OLTs;</li>
+          <li>iPBX exchange management;</li>
+          <li>PuTTy , WinSCP, and WinBox.</li>
+        </ol>
       </td>
       <td>
         <p>
@@ -182,14 +196,16 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da One Telecom -->
-        <ul><b>1. </b>Customer support on various channels;</ul>
-        <ul><b>2. </b>E-mail, phone calls and also a chat bot;</ul>
-        <ul><b>3. </b>JIRA platform for technical tickets;</ul>
-        <ul><b>4. </b>Technical data and evidence gathering;</ul>
-        <ul><b>5. </b>Remote acess to ONUs;</ul>
-        <ul><b>6. </b>Remote acess via Telnet using Putty;</ul>
-        <ul><b>7. </b>Huawei and Parks ONU management;</ul>
-        <ul><b>8. </b>iPBX exchange management.</ul>
+        <ol>
+          <li>Customer support on various channels;</li>
+          <li>E-mail, phone calls and also a chat bot;</li>
+          <li>JIRA platform for technical tickets;</li>
+          <li>Technical data and evidence gathering;</li>
+          <li>Remote acess to ONUs;</li>
+          <li>Remote acess via Telnet using Putty;</li>
+          <li>Huawei and Parks ONU management;</li>
+          <li>iPBX exchange management.</li>
+        </ol>
       </td>
    </tr>
 
@@ -210,13 +226,15 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da CanoasTec -->
-        <ul><b>1. </b>Remote support;</ul>
-        <ul><b>2. </b>Team Viewer and Ultra VNC;</ul>
-        <ul><b>3. </b>Problem solving using GLPI;</ul>
-        <ul><b>4. </b>Password resets on Active Directory;</ul>
-        <ul><b>5. </b>Grant of access on system folders;</ul>
-        <ul><b>6. </b>User maintanence on Active Directory;</ul>
-        <ul><b>7. </b>Training of new members of the team.</ul>
+        <ol>
+          <li>Remote support;</li>
+          <li>Team Viewer and Ultra VNC;</li>
+          <li>Problem solving using GLPI;</li>
+          <li>Password resets on Active Directory;</li>
+          <li>Grant of access on system folders;</li>
+          <li>User maintanence on Active Directory;</li>
+          <li>Training of new members of the team.</li>
+        </ol>
       </td>
       <td>
         <p>
@@ -225,12 +243,14 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Sindilojas Porto Alegre -->
-        <ul><b>1. </b>Maintenance of office materials;</ul>
-        <ul><b>2. </b>Cleaning and also consumable;</ul>
-        <ul><b>3. </b>Stock control of the warehouse;</ul>
-        <ul><b>4. </b>Quotation with several suppliers;</ul>
-        <ul><b>5. </b>External activities in general;</ul>
-        <ul><b>6. </b>Distribution of the supplies.</ul>
+        <ol>
+          <li>Maintenance of office materials;</li>
+          <li>Cleaning and also consumable;</li>
+          <li>Stock control of the warehouse;</li>
+          <li>Quotation with several suppliers;</li>
+          <li>External activities in general;</li>
+          <li>Distribution of the supplies.</li>
+        </ol>
       </td>
    </tr>
 
@@ -251,11 +271,13 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Exército Brasileiro -->
-        <ul><b>1. </b>Sentinel protocols and security;</ul>
-        <ul><b>2. </b>Warehouse experience;</ul>
-        <ul><b>3. </b>Storage organization and maintenance;</ul>
-        <ul><b>4. </b>Fire prevention instructions;</ul>
-        <ul><b>5. </b>Physical training routines, teamwork.</ul>
+        <ol>
+          <li>Sentinel protocols and security;</li>
+          <li>Warehouse experience;</li>
+          <li>Storage organization and maintenance;</li>
+          <li>Fire prevention instructions;</li>
+          <li>Physical training routines, teamwork.</li>
+        </ol>
       </td>
       <td>
         <p>
@@ -264,10 +286,12 @@ Technological system analysis, web and mobile development.
             <b>📌 Activities:</b>
         </p>
         <!-- Atividades da Conselho Regional de Farmácias do RS -->
-        <ul><b>1. </b>Document transportation;</ul>
-        <ul><b>2. </b>Digitalization of financial documents;</ul>
-        <ul><b>3. </b>Organization of payment receipts;</ul>
-        <ul><b>4. </b>Administrative routines in general.</ul>
+        <ol>
+          <li>Document transportation;</li>
+          <li>Digitalization of financial documents;</li>
+          <li>Organization of payment receipts;</li>
+          <li>Administrative routines in general.</ul>
+        </ol>
       </td>
    </tr>
 </table>
