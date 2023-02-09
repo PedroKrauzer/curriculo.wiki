@@ -9,7 +9,6 @@
 1. [Tech Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#tech-knowledge)
 2. [Actual Position](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-actual-position)
 3. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-professional-experience)
-4. [Extra Activities](https://github.com/PedroKrauzer/curriculo/wiki/Resume#extra-activities)
 ---
 
 ## Contact Information
