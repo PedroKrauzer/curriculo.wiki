@@ -7,8 +7,8 @@
 1. [Academic Formation](https://github.com/PedroKrauzer/curriculo/wiki/Resume#formation)
 1. [Language Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#languages)
 1. [Tech Knowledge](https://github.com/PedroKrauzer/curriculo/wiki/Resume#tech-knowledge)
-2. [Actual Position](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-actual-position)
-3. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#heavy_dollar_sign-professional-experience)
+2. [Actual Position](https://github.com/PedroKrauzer/curriculo/wiki/Resume#-actual-position)
+3. [Professional Experience](https://github.com/PedroKrauzer/curriculo/wiki/Resume#-professional-experience)
 ---
 
 ## Contact Information
