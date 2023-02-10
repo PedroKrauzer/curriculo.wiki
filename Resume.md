@@ -12,11 +12,11 @@
 ---
 
 ## Contact Information
-:e-mail: pedrokrauzer@hotmail.com
+📧 pedrokrauzer@hotmail.com
 
-:telephone_receiver: (51) 99239-2727 - [WhatsApp](https://api.whatsapp.com/send?phone=5551992392727)
+📞 (51) 99239-2727 - [WhatsApp](https://api.whatsapp.com/send?phone=5551992392727)
 
-:house: [Canoas / RS - Bairro Centro](https://bit.ly/2VmU7mI)
+🏠 [Canoas / RS - Bairro Centro](https://bit.ly/2VmU7mI)
 
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/pedro-krauzer-51103a101/)
 [<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white">](https://www.instagram.com/kraauzer/?hl=pt-br)
