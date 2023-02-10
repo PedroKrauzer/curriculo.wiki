@@ -123,7 +123,7 @@ Technological system analysis, web and mobile development.
     </tr>
 </table>
 
-## :heavy_dollar_sign: ACTUAL POSITION
+## 💲 ACTUAL POSITION
 
 <table>
   <tr>
@@ -141,7 +141,7 @@ Technological system analysis, web and mobile development.
   </tr>
 </table>
 
-## :heavy_dollar_sign: PROFESSIONAL EXPERIENCE
+## 💲 PROFESSIONAL EXPERIENCE
 
 <table>
     <tr>
